@@ -5,7 +5,7 @@
 5. Find out what options do you need to configure for the linter. For example, `govet` has only 1 option: [`check-shadowing`](https://github.com/golangci/golangci-lint/blob/master/.golangci.example.yml#L20). Choose default values to not being annoying for users of golangci-lint. Don't add more than 5 options, please. Add configuration options to:
   - [.golangci.example.yml](.golangci.example.yml) - the example of a configuration file. You can also add them to [.golangci.yml](https://github.com/golangci/golangci-lint/blob/master/.golangci.yml) if you think that this project needs not default values.
   - [config struct](https://github.com/golangci/golangci-lint/blob/master/pkg/config/config.go#L61) - don't forget about `mapstructure` tag for proper configuration files parsing by [pflag](https://github.com/spf13/pflag).
-  - [command-line options](https://github.com/golangci/golangci-lint/blob/master/pkg/commands/run.go#L67)
+  - [command-line options](https://github.com/golangci/golangci-lint/blob/master/pkg/commands/run.go#L67) - only if it's really needed: it will be changed often by a user.
   - [README](https://github.com/golangci/golangci-lint/blob/master/README.md#linters-options) section about linters options.
 6. Add linters code to vendors: `dep ensure -v`. Check that `Gopkg.{lock,toml}` got changes.
 7. Take a look at the example of [Pull Request with new linter support](https://github.com/golangci/golangci-lint/pull/47).
