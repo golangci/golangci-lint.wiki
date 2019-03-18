@@ -5,5 +5,5 @@
   - [.golangci.example.yml](.golangci.example.yml) - the example of a configuration file. You can also add them to [.golangci.yml](https://github.com/golangci/golangci-lint/blob/master/.golangci.yml) if you think that this project needs not default values.
   - [config struct](https://github.com/golangci/golangci-lint/blob/master/pkg/config/config.go#L61) - don't forget about `mapstructure` tag for proper configuration files parsing by [pflag](https://github.com/spf13/pflag).
 5. Run `make readme` to regenerate README.md: it will add information about the new linter into README.
-6. Add linters code to vendors: `dep ensure -v`. Check that `Gopkg.{lock,toml}` got changes.
+6. Add linters code to vendors: `GO111MODULE=on go mod vendor`.
 7. Take a look at the example of [Pull Request with new linter support](https://github.com/golangci/golangci-lint/pull/135).
