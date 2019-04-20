@@ -7,3 +7,5 @@
 5. Run `make readme` to regenerate README.md: it will add information about the new linter into README.
 6. Add linters code to vendors: `GO111MODULE=on go mod vendor`.
 7. Take a look at the example of [Pull Request with new linter support](https://github.com/golangci/golangci-lint/pull/135).
+
+XXX: If the linter is go/analysis based look at [govet](https://github.com/golangci/golangci-lint/blob/master/pkg/golinters/govet.go) integration.
